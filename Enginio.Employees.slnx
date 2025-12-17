@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Enginio.Employees.API/Enginio.Employees.API.csproj" />
+  <Project Path="Enginio.Employees.Application/Enginio.Employees.Application.csproj" />
+  <Project Path="Enginio.Employees.Domain/Enginio.Employees.Domain.csproj" />
+  <Project Path="Enginio.Employees.Presistance/Enginio.Employees.Presistance.csproj" />
+</Solution>
